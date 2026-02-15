@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>pict viewer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<svg>
+  <path d="M 0,0 1000,0 1000,1000 160,1000 160,70 0,70 Z" fill="#821382"></path>
+  <image y="70" width="160"
+    href="https://top.chi-zu.net/images/pict.png"></image>
+  <path d="M 160,200 160,215 1600,-200 1600,-400 Z"
+    fill="#c995c9"></path>
+</svg>
+
+<form id="form">
+  <input id="num" type="number" min="1" placeholder="作品No">
+  <div class="error" id="error"></div>
+  <input id="btn" type="submit" value="検索" disabled>
+</form>
+
+<div class="viewer" id="viewer">
+  <img id="img">
+  <div class="meta" id="meta"></div>
+</div>
+
+<script src="main.js" defer></script>
+</body>
+</html>
